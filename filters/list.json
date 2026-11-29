@@ -1,7 +1,7 @@
 {
   "name": "oc-ad-bye-pass / youtube + 한국 사이트 광고 차단",
-  "version": 20261128,
-  "updatedAt": "2026-11-28",
+  "version": 20261129,
+  "updatedAt": "2026-11-29",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. filters/ 안의 모든 리스트를 scripts/build-filters.mjs 가 합친 것이고, 확장이 받아가는 것은 이 파일입니다.",
   "rules": {
@@ -92,14 +92,12 @@
         ".ad_wrapper",
         ".banner_m",
         ".banner_wrap2",
-        ".happy-under-player-mobile",
         ".revenue_unit_item.adfit",
         ".revenue_unit_item.dable",
         ".revenue_unit_item.tenping",
         "[alt$='광고']",
         "[class*='ad'][id^='AD']:not([class*='add']):not([id^='ADD'])",
         "[class^='basic-banner'][id]",
-        "[class^='happy-header']",
         "[id^=\"div-gpt-ad\"]",
         "[id^='hd_pop']",
         "a[href*=\"//ad-api.enuri.info/\"]",
@@ -813,7 +811,6 @@
           "div.ad-wrapper"
         ],
         "auction.co.kr": [
-          ".plcc_banner",
           ".today-smart-shopping",
           "div.box__login-ad",
           "div[class$=\"_ad\"]"
@@ -2349,7 +2346,6 @@
         "gmarket.co.kr": [
           "#login-banner-box",
           ".js-impressionable.box__head-ad",
-          ".plcc_banner",
           "div[class$=\"-ad\"]"
         ],
         "gnu.kilho.net": [
@@ -2783,6 +2779,9 @@
           "div.wcms_banner",
           "div[class$=\"_ad\"]",
           "iframe[src*=\"//adguru.kr\"]"
+        ],
+        "imbc.com": [
+          "a[href^=\"https://sepay.org\"]"
         ],
         "imdb.com": [
           "div#promoted-partner-bar",
@@ -5460,12 +5459,6 @@
         ],
         "reviewgeek.com": [
           "div.adslot"
-        ],
-        "rgr.kr": [
-          "div[style='position:relative;z-index:11;']"
-        ],
-        "rgrong.net": [
-          "div[style='position:relative;z-index:11;']"
         ],
         "rhythmer.net": [
           "div[class$=\"Banner\"]"
