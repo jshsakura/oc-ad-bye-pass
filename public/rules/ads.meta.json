@@ -5,10 +5,10 @@
       "license": "GPL-3.0",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
       "counts": {
-        "block": 190031,
+        "block": 194780,
         "allow": 11,
         "cosmetic": 0,
-        "unsupported": 726,
+        "unsupported": 728,
         "skipped": 184
       }
     },
@@ -17,10 +17,10 @@
       "license": "GPL-3.0 / CC BY-SA 3.0",
       "url": "https://easylist.to/easylist/easylist.txt",
       "counts": {
-        "block": 45669,
+        "block": 47195,
         "allow": 1,
-        "cosmetic": 11200,
-        "unsupported": 6861,
+        "cosmetic": 11242,
+        "unsupported": 6654,
         "skipped": 263
       }
     },
@@ -29,10 +29,10 @@
       "license": "GPL-3.0 / CC BY-SA 3.0",
       "url": "https://easylist.to/easylist/easyprivacy.txt",
       "counts": {
-        "block": 47307,
+        "block": 47349,
         "allow": 4,
-        "cosmetic": 39,
-        "unsupported": 9414,
+        "cosmetic": 42,
+        "unsupported": 9456,
         "skipped": 55
       }
     },
@@ -49,12 +49,12 @@
       }
     }
   ],
-  "totalDomains": 202098,
-  "blockedDomains": 202098,
-  "ruleCount": 203,
+  "totalDomains": 206933,
+  "blockedDomains": 206933,
+  "ruleCount": 208,
   "batchSize": 1000,
   "droppedForLimit": 0,
-  "subsumedBySubdomainRule": 3813,
+  "subsumedBySubdomainRule": 3825,
   "maxRules": 30000,
   "pinned": 40,
   "neverBlock": [
