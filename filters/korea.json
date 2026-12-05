@@ -1,7 +1,7 @@
 {
   "name": "한국 사이트 광고 차단",
-  "version": 20261204,
-  "updatedAt": "2026-12-04",
+  "version": 20261205,
+  "updatedAt": "2026-12-05",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: List-KR (GPL-3.0) — https://github.com/List-KR/List-KR · YousList (CC BY 4.0) — https://github.com/yous/YousList · 애드가드 갤러리 필터 (Apache-2.0) — https://github.com/hooray804/adguard-gallery-filter",
   "rules": {
@@ -1492,9 +1492,6 @@
           ".da_login-phone"
         ],
         "dak.gg": [
-          "#venatus-container-top",
-          ".ad[id=\"mobile-takeover\"]",
-          ".normalAd-wrapper",
           "div[class^=\"ad_\"]:not(.ad_lst)",
           "div[id^=\"venatus-\"][id*=\"-banner-\"]"
         ],
@@ -5593,6 +5590,15 @@
         ],
         "skyscanner.co.kr": [
           "div.mpu-advert"
+        ],
+        "slant.co": [
+          "div.Ad-InArticle",
+          "div.AdContainer",
+          "div.AdContainer-Sidebar",
+          "div._SummaryPageHeaderAdView",
+          "div._SummaryPageOptionAdView",
+          "div._SummaryPageSidebarAdView",
+          "div._SummaryPageSidebarStickyAdView"
         ],
         "slashdot.org": [
           "div.adwrap",
