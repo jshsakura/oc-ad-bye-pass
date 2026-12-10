@@ -1,7 +1,7 @@
 {
   "name": "한국 사이트 광고 차단",
-  "version": 20261209,
-  "updatedAt": "2026-12-09",
+  "version": 20261210,
+  "updatedAt": "2026-12-10",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: List-KR (GPL-3.0) — https://github.com/List-KR/List-KR · YousList (CC BY 4.0) — https://github.com/yous/YousList · 애드가드 갤러리 필터 (Apache-2.0) — https://github.com/hooray804/adguard-gallery-filter",
   "rules": {
@@ -1130,6 +1130,9 @@
         "bujatv9.me": [
           "div#load_check_app",
           "div.each_adv_center"
+        ],
+        "buly.kr": [
+          ".coupang_banner"
         ],
         "businessinsider.com": [
           "div.ad",
@@ -5590,15 +5593,6 @@
         ],
         "skyscanner.co.kr": [
           "div.mpu-advert"
-        ],
-        "slant.co": [
-          "div.Ad-InArticle",
-          "div.AdContainer",
-          "div.AdContainer-Sidebar",
-          "div._SummaryPageHeaderAdView",
-          "div._SummaryPageOptionAdView",
-          "div._SummaryPageSidebarAdView",
-          "div._SummaryPageSidebarStickyAdView"
         ],
         "slashdot.org": [
           "div.adwrap",

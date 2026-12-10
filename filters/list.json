@@ -1,7 +1,7 @@
 {
   "name": "oc-ad-bye-pass / youtube + 한국 사이트 광고 차단",
-  "version": 20261209,
-  "updatedAt": "2026-12-09",
+  "version": 20261210,
+  "updatedAt": "2026-12-10",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. filters/ 안의 모든 리스트를 scripts/build-filters.mjs 가 합친 것이고, 확장이 받아가는 것은 이 파일입니다.",
   "rules": {
@@ -1205,6 +1205,9 @@
         "bujatv9.me": [
           "div#load_check_app",
           "div.each_adv_center"
+        ],
+        "buly.kr": [
+          ".coupang_banner"
         ],
         "businessinsider.com": [
           "div.ad",
@@ -5665,15 +5668,6 @@
         ],
         "skyscanner.co.kr": [
           "div.mpu-advert"
-        ],
-        "slant.co": [
-          "div.Ad-InArticle",
-          "div.AdContainer",
-          "div.AdContainer-Sidebar",
-          "div._SummaryPageHeaderAdView",
-          "div._SummaryPageOptionAdView",
-          "div._SummaryPageSidebarAdView",
-          "div._SummaryPageSidebarStickyAdView"
         ],
         "slashdot.org": [
           "div.adwrap",
