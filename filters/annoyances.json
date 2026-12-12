@@ -1,7 +1,7 @@
 {
   "name": "쿠키 동의창·성가신 배너",
-  "version": 20261211,
-  "updatedAt": "2026-12-11",
+  "version": 20261212,
+  "updatedAt": "2026-12-12",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: Easylist Cookie List (GPL-3.0 / CC BY-SA 3.0) — https://easylist.to/ · AdGuard Cookie Notices (GPL-3.0) — https://github.com/AdguardTeam/AdguardFilters",
   "rules": {
     "hide": {
@@ -1210,6 +1210,12 @@
     },
     "domains": {
       "cookieBanners": {
+        "agrarshop-online.com": [
+          "#darkBack"
+        ],
+        "agrica.co.il": [
+          "#upnext-cookie-notice"
+        ],
         "agriline24.de": [
           "body .pp-accept-cookies-block"
         ],
@@ -4846,6 +4852,9 @@
         "atarim.gov.il": [
           ".gdpr"
         ],
+        "atas.info": [
+          ".styles_container__uVZ0U"
+        ],
         "atass.org": [
           ".modal-cacsp-position"
         ],
@@ -7167,6 +7176,9 @@
         ],
         "beko.vn": [
           ".ntfCookie"
+        ],
+        "bel.ru": [
+          ".styles_container__uVZ0U"
         ],
         "belapb.by": [
           ".cookies-modal"
@@ -9822,18 +9834,6 @@
         ],
         "boozt.com": [
           ".vwo-overlay"
-        ],
-        "boraszportal.hu": [
-          "#layout_advertising_bottom"
-        ],
-        "bordersdown.net": [
-          ".guestwarn"
-        ],
-        "bordoklavyeli.net": [
-          "#text-5"
-        ],
-        "boredteachers.com": [
-          ".cookie__banner"
         ]
       }
     },
