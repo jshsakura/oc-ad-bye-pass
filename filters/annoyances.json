@@ -1,7 +1,7 @@
 {
   "name": "쿠키 동의창·성가신 배너",
-  "version": 20261213,
-  "updatedAt": "2026-12-13",
+  "version": 20261214,
+  "updatedAt": "2026-12-14",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: Easylist Cookie List (GPL-3.0 / CC BY-SA 3.0) — https://easylist.to/ · AdGuard Cookie Notices (GPL-3.0) — https://github.com/AdguardTeam/AdguardFilters",
   "rules": {
     "hide": {
@@ -2007,6 +2007,9 @@
         ],
         "aldrimer.no": [
           "#cookie-law-info-bar"
+        ],
+        "alebranie.pl": [
+          "#cc_div"
         ],
         "alecu.org": [
           ".ToastGdpr__wrapper__7lpbP"
@@ -6988,6 +6991,9 @@
         "bebeautiful.in": [
           "#_evidon_banner"
         ],
+        "bebee.com": [
+          "div[data-cookie-banner]"
+        ],
         "bebeez.it": [
           "#gdpr_cookie_banner"
         ],
@@ -9565,6 +9571,9 @@
         "bohemiagoldcrystal.com": [
           "#dm-cookie-popup-container"
         ],
+        "boink.st": [
+          "body .cookie"
+        ],
         "bojoko.com": [
           ".evt-notification-bottom"
         ],
@@ -9825,15 +9834,6 @@
         ],
         "bootscore.me": [
           "#bs-cookie-settings"
-        ],
-        "bootstrap.academy": [
-          ".z-50"
-        ],
-        "bootstrapmade.com": [
-          ".cookie-bar"
-        ],
-        "boovell.ru": [
-          ".consent-banner"
         ]
       }
     },
