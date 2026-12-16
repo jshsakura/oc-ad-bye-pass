@@ -4795,6 +4795,9 @@
         "astra-mag.com": [
           ".cookies"
         ],
+        "astrahovanie.ru": [
+          "div[class^=\"Cookies\"]"
+        ],
         "astralhotels.co.il": [
           "div[class*=\"CookieBanner\"]"
         ],
@@ -7687,6 +7690,9 @@
         "beykent.edu.tr": [
           "#kvkk-bar"
         ],
+        "beyondcanon.com": [
+          ".justify-center.justify-items-center.bg-white"
+        ],
         "beyondthebox.it": [
           ".elementor-popup-modal"
         ],
@@ -9825,12 +9831,6 @@
         ],
         "boostbike.uk": [
           ".consent"
-        ],
-        "boostroyal.cn": [
-          ".bg-black.fixed"
-        ],
-        "boosty.to": [
-          "div[class^=\"GdprOffer\"]"
         ]
       }
     },
