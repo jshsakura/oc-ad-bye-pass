@@ -1,7 +1,7 @@
 {
   "name": "쿠키 동의창·성가신 배너",
-  "version": 20261214,
-  "updatedAt": "2026-12-14",
+  "version": 20261216,
+  "updatedAt": "2026-12-16",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: Easylist Cookie List (GPL-3.0 / CC BY-SA 3.0) — https://easylist.to/ · AdGuard Cookie Notices (GPL-3.0) — https://github.com/AdguardTeam/AdguardFilters",
   "rules": {
     "hide": {
@@ -2122,6 +2122,9 @@
         "alimar.com.tr": [
           "#terms-and-conditions"
         ],
+        "alinamund.com": [
+          "#ckb"
+        ],
         "alinco.co.jp": [
           "#cc-main"
         ],
@@ -2244,6 +2247,9 @@
         ],
         "allkauf-ausbauhaus.de": [
           ".tx-aecookies-show"
+        ],
+        "allkeyshop.com": [
+          ".cookie-consent-root"
         ],
         "allmyfaves.com": [
           ".cookie-consent-banner"
@@ -5662,6 +5668,9 @@
         "avans.pl": [
           "div[data-component=\"cookieContent\"]"
         ],
+        "avantajbilisim.com": [
+          ".cookie-agreement-module"
+        ],
         "avantarte.com": [
           ".cookie-banner-container"
         ],
@@ -5826,6 +5835,9 @@
         ],
         "avtogaz.ru": [
           ".cookie__popup"
+        ],
+        "avtormedia.ru": [
+          "div[data-storage-item^=\"t657cookiename_\"]"
         ],
         "avtovzglyad.ru": [
           "#cookie-consent"
@@ -9819,21 +9831,6 @@
         ],
         "boosty.to": [
           "div[class^=\"GdprOffer\"]"
-        ],
-        "boot.dev": [
-          ".fixed.bottom-5"
-        ],
-        "bootcampdrivers.freeforums.net": [
-          ".gdpr-banner-content-wrapper"
-        ],
-        "bootcomp.ru": [
-          ".cookieagry"
-        ],
-        "booth.pm": [
-          ".agreement-banner"
-        ],
-        "bootscore.me": [
-          "#bs-cookie-settings"
         ]
       }
     },
