@@ -1,7 +1,7 @@
 {
   "name": "한국 사이트 광고 차단",
-  "version": 20261216,
-  "updatedAt": "2026-12-16",
+  "version": 20261217,
+  "updatedAt": "2026-12-17",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: List-KR (GPL-3.0) — https://github.com/List-KR/List-KR · YousList (CC BY 4.0) — https://github.com/yous/YousList · 애드가드 갤러리 필터 (Apache-2.0) — https://github.com/hooray804/adguard-gallery-filter",
   "rules": {
@@ -1262,6 +1262,7 @@
         ],
         "chzzk.naver.com": [
           ".webplayer-internal-core-dimmed",
+          ":is(#home_banner, #live_end_banner, #vod_end_banner, #live_rs_banner, #vod_rs_banner)",
           "div#live_end_banner",
           "div[class^=\"live_end_banner_container__\"]",
           "div[class^=\"popup_cheat_key_container__\"]"
