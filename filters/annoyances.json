@@ -1,7 +1,7 @@
 {
   "name": "쿠키 동의창·성가신 배너",
-  "version": 20261217,
-  "updatedAt": "2026-12-17",
+  "version": 20261218,
+  "updatedAt": "2026-12-18",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: Easylist Cookie List (GPL-3.0 / CC BY-SA 3.0) — https://easylist.to/ · AdGuard Cookie Notices (GPL-3.0) — https://github.com/AdguardTeam/AdguardFilters",
   "rules": {
     "hide": {
@@ -1210,6 +1210,9 @@
     },
     "domains": {
       "cookieBanners": {
+        "agrar-fachversand.com": [
+          ".cookie-permission-container"
+        ],
         "agrarlex.pl": [
           ".terms-cookies"
         ],
@@ -2103,6 +2106,9 @@
         ],
         "alibre.info": [
           "#consent"
+        ],
+        "alice.yandex.ru": [
+          "div[data-testid=\"CookieAgreement\"]"
         ],
         "alicecooper.com": [
           ".gdpr-modal"
@@ -5566,6 +5572,9 @@
         "autoreisen.com": [
           ".cookie"
         ],
+        "autoreparaturen.de": [
+          "#klaro"
+        ],
         "autoride.sk": [
           ".ReactModalPortal"
         ],
@@ -7687,9 +7696,6 @@
         "beykent.edu.tr": [
           "#kvkk-bar"
         ],
-        "beyondcanon.com": [
-          ".justify-center.justify-items-center.bg-white"
-        ],
         "beyondthebox.it": [
           ".elementor-popup-modal"
         ],
@@ -9493,6 +9499,9 @@
         "bo.um.warszawa.pl": [
           ".cookies__container"
         ],
+        "bo3.gg": [
+          "#cookies"
+        ],
         "boardgamegeek.com": [
           "#cc--main"
         ],
@@ -9781,6 +9790,9 @@
         "bookiply.com": [
           ".bottom-0.fixed"
         ],
+        "bookique.app": [
+          ".fixed.bottom-0"
+        ],
         "bookitit.com": [
           "#cookie-law-info-bar"
         ],
@@ -9819,18 +9831,6 @@
         ],
         "boomverzorgingmichiel.be": [
           ".cookies"
-        ],
-        "boords.com": [
-          ".bottom-0.fixed"
-        ],
-        "boost.com.mt": [
-          "#cookie-law-info-bar"
-        ],
-        "boostbike.uk": [
-          ".consent"
-        ],
-        "boostroyal.cn": [
-          ".bg-black.fixed"
         ]
       }
     },
