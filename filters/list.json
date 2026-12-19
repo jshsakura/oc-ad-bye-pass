@@ -1,7 +1,7 @@
 {
   "name": "oc-ad-bye-pass / youtube + 한국 사이트 광고 차단",
-  "version": 20261218,
-  "updatedAt": "2026-12-18",
+  "version": 20261219,
+  "updatedAt": "2026-12-19",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. filters/ 안의 모든 리스트를 scripts/build-filters.mjs 가 합친 것이고, 확장이 받아가는 것은 이 파일입니다.",
   "rules": {
@@ -3064,6 +3064,9 @@
           "div.banner_event_box",
           "div.float_banner",
           "div.rotate_half_banner"
+        ],
+        "kamsa.hitorikoubou.com": [
+          ":is(div.adrail, div.adbox)"
         ],
         "kasina.co.kr": [
           "#layerModalBUSE_MOBILE"
