@@ -1,7 +1,7 @@
 {
   "name": "한국 사이트 광고 차단",
-  "version": 20261221,
-  "updatedAt": "2026-12-21",
+  "version": 20261222,
+  "updatedAt": "2026-12-22",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: List-KR (GPL-3.0) — https://github.com/List-KR/List-KR · YousList (CC BY 4.0) — https://github.com/yous/YousList · 애드가드 갤러리 필터 (Apache-2.0) — https://github.com/hooray804/adguard-gallery-filter",
   "rules": {
@@ -2806,8 +2806,10 @@
         "issuefeed.dcinside.com": [
           "div.body-ad",
           "div[class*=\" page_content-sticky-bottom__\"]",
+          "div[class*=\" page_top-ad-box-sticky___\"]",
           "div[class*=\"page_top-ad-box\"], div[class*=\"page_content-ad-box\"], div.content-ad-box, div.body-ad, div.ad-sense-box",
-          "div[class^=\"page_content-ad-box__\"]"
+          "div[class^=\"page_content-ad-box__\"]",
+          "div[class^=\"page_top-ad-box-sticky___\"]"
         ],
         "issuetory.co.kr": [
           ".code-block-6"
@@ -5663,15 +5665,6 @@
         ],
         "soxak.com": [
           "div[id$=\"-ad\"]"
-        ],
-        "spectrum.ieee.org": [
-          "article.advertisement-wrapper",
-          "div#mobile-rectangle-ad",
-          "div.ad-module",
-          "div.ad-wrapper",
-          "div.home-ad-wrapper",
-          "div.masthead-wrap",
-          "div.medium-top-ad"
         ],
         "speee-ad.akamaized.net": [
           "div.ad_response[id^=\"__uz__slot_index_\"]"
