@@ -1,7 +1,7 @@
 {
   "name": "쿠키 동의창·성가신 배너",
-  "version": 20261222,
-  "updatedAt": "2026-12-22",
+  "version": 20261223,
+  "updatedAt": "2026-12-23",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: Easylist Cookie List (GPL-3.0 / CC BY-SA 3.0) — https://easylist.to/ · AdGuard Cookie Notices (GPL-3.0) — https://github.com/AdguardTeam/AdguardFilters",
   "rules": {
     "hide": {
@@ -1210,9 +1210,6 @@
     },
     "domains": {
       "cookieBanners": {
-        "agoranovale.com.br": [
-          "#cookieconsent"
-        ],
         "agrar-fachversand.com": [
           ".cookie-permission-container"
         ],
@@ -2116,6 +2113,9 @@
         "alicecooper.com": [
           ".gdpr-modal"
         ],
+        "alicesw.com": [
+          ".cookie-consent"
+        ],
         "aliciagame.com": [
           "#block-block-6"
         ],
@@ -2565,6 +2565,9 @@
         ],
         "altingunband.com": [
           ".cookies-regulation"
+        ],
+        "altinkaynak.com": [
+          ".cookie-consent"
         ],
         "altium.com": [
           ".altium-privacy-bar"
@@ -5521,6 +5524,9 @@
         "autoline.de": [
           "body .pp-accept-cookies-block"
         ],
+        "automagazin.rs": [
+          ".AM-Saglasnost"
+        ],
         "automation.siemens.com": [
           "#cm-banner"
         ],
@@ -5664,6 +5670,9 @@
         ],
         "avaaz.org": [
           ".gdpr-block"
+        ],
+        "avada.com": [
+          ".awb-privacy-bar"
         ],
         "avadas.de": [
           "#cookieManger"
@@ -7873,6 +7882,9 @@
         "bidvestbank.co.za": [
           ".toast"
         ],
+        "bidvol.com": [
+          ".layout-cookie"
+        ],
         "biedronka.pl": [
           "#cookiepopupdiv"
         ],
@@ -9816,21 +9828,6 @@
         ],
         "booknet.co.il": [
           ".ec_modal-cover"
-        ],
-        "booknet.ua": [
-          ".bn_cookies"
-        ],
-        "bookrix.de": [
-          "#allowCookies"
-        ],
-        "booksy.com": [
-          ".c-cookiesBar"
-        ],
-        "booktime.pl": [
-          "#cc-main"
-        ],
-        "bookwhen.com": [
-          ".cookie-banner"
         ]
       }
     },
