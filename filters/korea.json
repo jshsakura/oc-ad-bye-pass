@@ -1,7 +1,7 @@
 {
   "name": "한국 사이트 광고 차단",
-  "version": 20261223,
-  "updatedAt": "2026-12-23",
+  "version": 20261224,
+  "updatedAt": "2026-12-24",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. 직접 고치지 마세요 — scripts/build-filters.mjs 가 하루에 한 번 다시 만듭니다. 출처: List-KR (GPL-3.0) — https://github.com/List-KR/List-KR · YousList (CC BY 4.0) — https://github.com/yous/YousList · 애드가드 갤러리 필터 (Apache-2.0) — https://github.com/hooray804/adguard-gallery-filter",
   "rules": {
@@ -6218,21 +6218,6 @@
           "div.at-banner",
           "td.at-banner"
         ],
-        "torrentqq401.com": [
-          ".row-banner, .at-banner"
-        ],
-        "torrentqq402.com": [
-          ".row-banner, .at-banner"
-        ],
-        "torrentqq403.com": [
-          ".row-banner, .at-banner"
-        ],
-        "torrentqq404.com": [
-          ".row-banner, .at-banner"
-        ],
-        "torrentqq405.com": [
-          ".row-banner, .at-banner"
-        ],
         "torrentqq406.com": [
           ".row-banner, .at-banner"
         ],
@@ -6246,6 +6231,27 @@
           ".row-banner, .at-banner"
         ],
         "torrentqq410.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq411.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq412.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq413.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq414.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq415.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq416.com": [
+          ".row-banner, .at-banner"
+        ],
+        "torrentqq417.com": [
           ".row-banner, .at-banner"
         ],
         "torrentqq418.com": [
