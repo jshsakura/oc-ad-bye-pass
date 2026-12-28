@@ -1,7 +1,7 @@
 {
   "name": "oc-ad-bye-pass / youtube + 한국 사이트 광고 차단",
-  "version": 20261227,
-  "updatedAt": "2026-12-27",
+  "version": 20261228,
+  "updatedAt": "2026-12-28",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. filters/ 안의 모든 리스트를 scripts/build-filters.mjs 가 합친 것이고, 확장이 받아가는 것은 이 파일입니다.",
   "rules": {
@@ -5021,7 +5021,7 @@
           "div.bannerwrap"
         ],
         "novelpia.com": [
-          ".novel_banner"
+          ".novel_banner, .viewer-floating-banner-float"
         ],
         "now.rememberapp.co.kr": [
           ".now_content_ads__wrapper"
