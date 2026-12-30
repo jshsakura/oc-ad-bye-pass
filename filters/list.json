@@ -1,7 +1,7 @@
 {
   "name": "oc-ad-bye-pass / youtube + 한국 사이트 광고 차단",
-  "version": 20261229,
-  "updatedAt": "2026-12-29",
+  "version": 20261230,
+  "updatedAt": "2026-12-30",
   "lang": "ko",
   "_readme": "자동 생성 파일입니다. filters/ 안의 모든 리스트를 scripts/build-filters.mjs 가 합친 것이고, 확장이 받아가는 것은 이 파일입니다.",
   "rules": {
@@ -3558,10 +3558,10 @@
           "div.contBn_foot"
         ],
         "m.blog.naver.com": [
-          "div#ad-head-slot",
-          "div._adPost",
-          "div.section_powerlink",
-          "div[class^=\"head_ad_wrap__\"]"
+          "div[class^=\"BottomAdvertise__section_powerlink_wrap--\"]",
+          "div[class^=\"CenterAdvertise__ssp_adcontent--\"]",
+          "div[class^=\"FeedAdvertise__advertise_wrap--\"]",
+          "div[class^=\"HeadAdvertise__head_ad_wrap--\"]"
         ],
         "m.bntnews.hankyung.com": [
           "aside.ad_btm"
